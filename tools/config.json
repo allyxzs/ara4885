@@ -1,0 +1,33 @@
+{
+ "n": 4885,
+ "name": "Inclusive Fashion Planner",
+ "function": "Local inclusive fashion planner with goals, tasks, deadlines and on-device reminders",
+ "palette": "#ff9770",
+ "layout": "rail",
+ "port": 48850,
+ "defaults": [
+  34.0,
+  8.5,
+  1.0,
+  8.0
+ ],
+ "result": [
+  25.5,
+  3.19,
+  16.5,
+  25.0
+ ],
+ "inputs": [
+  "Planned inclusive garment projects",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"30\" r=\"10\" fill=\"none\" stroke=\"#ff9770\" stroke-width=\"6\"/><path d=\"M60 44 v26 M34 56 h52 M60 70 l-16 30 M60 70 l16 30\" fill=\"none\" stroke=\"#ff9770\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M44 84 h32\" stroke=\"#ff9770\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
